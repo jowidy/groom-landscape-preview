@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "headline": "A yard that feels at home",
+    "intro": "Tell Groom Landscape Designs of Georgetown what you have in mind for your outdoor space. We can talk through your priorities, your property, and how you want to use your yard.",
+    "details": [
+      {
+        "title": "Plan around your property",
+        "text": "Sun, shade, and the way water moves across a yard can help guide the layout and plant choices."
+      },
+      {
+        "title": "Make room for everyday life",
+        "text": "Consider how paths, gathering spaces, and planting areas could connect the parts of your yard you use most."
+      }
+    ],
+    "prompt": "Tell us about your Georgetown project."
+  },
+  {
+    "slug": "round-rock",
+    "name": "Round Rock",
+    "headline": "Bring your outdoor ideas together",
+    "intro": "Whether you are starting with a blank yard or rethinking an existing space, share your ideas with Groom Landscape Designs of Georgetown. We can discuss landscape design and installation for your property and priorities.",
+    "details": [
+      {
+        "title": "A comfortable place to gather",
+        "text": "Think about where you want to sit, entertain, or spend time outside, along with the sun and shade at different times of day."
+      },
+      {
+        "title": "A clear way through",
+        "text": "Paths and planting beds can help organize the space between your home, yard, and outdoor gathering areas."
+      }
+    ],
+    "prompt": "Tell us what you envision for your Round Rock yard."
+  },
+  {
+    "slug": "leander",
+    "name": "Leander",
+    "headline": "Shape a yard for the way you live",
+    "intro": "A thoughtful landscape starts with your property and the way you want to use it. Share your Leander project with Groom Landscape Designs of Georgetown to start the conversation.",
+    "details": [
+      {
+        "title": "Work with the lay of the land",
+        "text": "Changes in grade and the movement of water are useful things to discuss when considering a yard layout."
+      },
+      {
+        "title": "Create inviting outdoor spaces",
+        "text": "Plantings, paths, and gathering areas can be planned together around your goals for the yard."
+      }
+    ],
+    "prompt": "Tell us about your Leander property and ideas."
+  },
+  {
+    "slug": "north-austin",
+    "name": "North Austin",
+    "headline": "Make more of your outdoor space",
+    "intro": "Groom Landscape Designs of Georgetown can talk with you about your North Austin landscape ideas, from a welcoming entry to a backyard made for spending time outside. Tell us about your space and what you would like to change.",
+    "details": [
+      {
+        "title": "Consider privacy and views",
+        "text": "Screening and thoughtful planting placement can help shape how an outdoor space feels from the house and yard."
+      },
+      {
+        "title": "Connect the spaces you use",
+        "text": "A practical layout can bring entries, paths, and outdoor living areas together."
+      }
+    ],
+    "prompt": "Share your North Austin landscape plans."
+  },
+  {
+    "slug": "cedar-park",
+    "name": "Cedar Park",
+    "headline": "Start with the right fit",
+    "intro": "Have a landscape project in Cedar Park? Tell Groom Landscape Designs of Georgetown about the property and your ideas. We can discuss the scope and location upfront to see whether the project is a fit.",
+    "details": [
+      {
+        "title": "Share your priorities",
+        "text": "A few details about how you want to use the yard can help start a useful conversation about the project."
+      },
+      {
+        "title": "Look at the whole property",
+        "text": "Sun, shade, access, and existing features may all influence how a landscape comes together."
+      }
+    ],
+    "prompt": "Tell us where your Cedar Park project is and what you have in mind."
+  },
+  {
+    "slug": "liberty-hill",
+    "name": "Liberty Hill",
+    "headline": "Give your ideas room to grow",
+    "intro": "If you are considering a landscape project in Liberty Hill, share a little about your property and goals with Groom Landscape Designs of Georgetown. We can talk through location and project scope upfront to see whether it is a fit.",
+    "details": [
+      {
+        "title": "Plan for how you use the space",
+        "text": "Consider the routes you take across the property and the places where you would like to gather or relax."
+      },
+      {
+        "title": "Account for the conditions",
+        "text": "The amount of sun, existing shade, and the way the ground slopes can inform the design conversation."
+      }
+    ],
+    "prompt": "Share your Liberty Hill location and project ideas."
+  },
+  {
+    "slug": "south-austin",
+    "name": "South Austin",
+    "headline": "A conversation for larger custom projects",
+    "intro": "Groom Landscape Designs of Georgetown selectively considers larger custom landscape projects in South Austin. Tell us about your property, the scope you have in mind, and your goals so we can discuss whether your project is a fit.",
+    "details": [
+      {
+        "title": "Start with the full vision",
+        "text": "Share the outdoor spaces you want to create and how you hope to use them."
+      },
+      {
+        "title": "Consider the property as a whole",
+        "text": "Access, sun, shade, and the relationship between gathering areas and planting can help guide an initial discussion."
+      }
+    ],
+    "prompt": "Tell us about your South Austin property and the scope of your project."
+  }
+]

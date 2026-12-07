@@ -10,6 +10,7 @@ PUBLISHABLE_FILES = {
     ".avif", ".css", ".gif", ".html", ".ico", ".jpeg", ".jpg", ".js",
     ".png", ".svg", ".webp", ".woff2",
 }
+FONT_LICENSES = {"dm-sans-OFL.txt", "newsreader-OFL.txt"}
 
 
 class PreviewPage(HTMLParser):
@@ -42,7 +43,7 @@ def main():
         relative = path.relative_to(SITE)
         if path.is_symlink() or any(part.startswith(".") for part in relative.parts):
             errors.append(f"{relative}: linked or hidden files cannot be published")
-        elif path.is_file() and path.suffix.lower() not in PUBLISHABLE_FILES:
+        elif path.is_file() and path.suffix.lower() not in PUBLISHABLE_FILES and path.name not in FONT_LICENSES:
             errors.append(f"{relative}: file type is outside the preview asset list")
 
     for path in pages:
