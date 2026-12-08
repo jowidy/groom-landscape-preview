@@ -71,7 +71,7 @@
     "slug": "cedar-park",
     "name": "Cedar Park",
     "headline": "Bring one clear priority",
-    "intro": "For a project in Cedar Park, share the location, the part of the yard that needs work and how much you want to change. We’ll discuss whether the project fits.",
+    "intro": "Start with the part of your Cedar Park yard you most want to change. It might be a sunny patio that needs shade or a front walk you’d like to make easier to use.",
     "details": [
       {
         "title": "Pick the first problem",
@@ -88,7 +88,7 @@
     "slug": "liberty-hill",
     "name": "Liberty Hill",
     "headline": "Plan the space around the house",
-    "intro": "If your Liberty Hill property has extra room, think about which outdoor areas you want to use regularly. Share the location and scope so we can discuss fit.",
+    "intro": "If your Liberty Hill property has room to spread out, start with the places you’d like to use most often. Think about how you’ll get there from the house.",
     "details": [
       {
         "title": "Keep daily uses close",
@@ -105,7 +105,7 @@
     "slug": "south-austin",
     "name": "South Austin",
     "headline": "Describe the full project",
-    "intro": "If you’re considering a larger custom landscape in South Austin, tell us where the property is and how much of the yard you want to redesign. Groom can discuss fit for your project.",
+    "intro": "Planning a larger landscape project in South Austin? Tell us where the property is and which parts of the yard you’d like to redesign.",
     "details": [
       {
         "title": "Tell us what needs to work together",
@@ -116,6 +116,6 @@
         "text": "Share site access, features you want to keep and any timing that matters to you."
       }
     ],
-    "prompt": "Tell us about your South Austin property and the scope of your project."
+    "prompt": "Tell us about your South Austin property and what you’d like to change."
   }
 ]

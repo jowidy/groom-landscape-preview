@@ -21,6 +21,7 @@ document.querySelectorAll("[data-concepts]").forEach((section) => {
 
 document.querySelectorAll("[data-estimate]").forEach((form) => {
   const status = form.querySelector(".form-status");
+  const contact = form.querySelector(".form-contact");
   const errorSummary = form.querySelector(".form-error");
   const focus = form.querySelector("#quote-focus");
   const focusStatus = form.querySelector(".focus-status");
@@ -28,7 +29,7 @@ document.querySelectorAll("[data-estimate]").forEach((form) => {
   document.querySelectorAll("[data-apply-concept]").forEach((link) => {
     link.addEventListener("click", () => {
       focus.value = link.dataset.applyConcept;
-      focusStatus.textContent = `Project focus added: ${focus.selectedOptions[0].textContent}.`;
+      focusStatus.textContent = `${focus.selectedOptions[0].textContent} selected.`;
     });
   });
 
@@ -56,11 +57,13 @@ document.querySelectorAll("[data-estimate]").forEach((form) => {
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    status.textContent = "Preview complete. No estimate request was sent.";
+    status.textContent = "Online requests are unavailable right now. Your request hasn’t been sent.";
+    contact.hidden = false;
   });
 
   form.addEventListener("input", (event) => {
     status.textContent = "";
+    contact.hidden = true;
     if (event.target.hasAttribute("aria-invalid")) updateFieldError(event.target);
     if (!form.querySelector("[aria-invalid]")) errorSummary.textContent = "";
   });
