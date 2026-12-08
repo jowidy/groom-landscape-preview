@@ -49,9 +49,8 @@ def site_header(base):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="{base}" aria-label="Groom Landscape Designs home">
-      <span class="brand-name">Groom</span>
-      <span class="brand-detail">Landscape Designs</span>
+    <a class="brand header-brand" href="{base}" aria-label="Groom Landscape Designs home">
+      <img src="{base}assets/groom-logo-horizontal.png" alt="" width="520" height="120">
     </a>
     <div class="header-actions">
       <nav class="desktop-nav" aria-label="Main navigation">
@@ -85,8 +84,7 @@ def site_footer(base):
   <div class="shell footer-inner">
     <div class="footer-brand">
       <a class="brand" href="{base}" aria-label="Groom Landscape Designs home">
-        <span class="brand-name">Groom</span>
-        <span class="brand-detail">Landscape Designs</span>
+        <img src="{base}assets/groom-logo-stacked-cream.png" alt="" width="440" height="330" loading="lazy" decoding="async">
       </a>
       <p>Georgetown, Texas</p>
     </div>
@@ -174,6 +172,7 @@ def document(route, title, description, content):
   <meta name="theme-color" content="#182f22">
   <meta name="description" content="{escape(description)}">
   <title>{escape(title)} | Groom Landscape Designs</title>
+  <link rel="icon" type="image/png" href="{base}assets/groom-oak-icon.png" sizes="64x64">
   <link rel="stylesheet" href="{base}assets/groom.css">
   <script src="{base}assets/groom.js" defer></script>
 </head>
@@ -283,10 +282,10 @@ def home():
 <div id="possibilities">{concepts_section(base)}</div>
 <section class="about-section" id="meet-conner" aria-labelledby="about-heading">
   <div class="shell about-inner">
-    <div class="about-mark"><img src="{base}assets/groom-logo.webp" alt="Groom Landscape Designs. Your Plan or Ours." loading="lazy" decoding="async"></div>
+    <h2 id="about-heading">Meet Conner Groom.</h2>
     <div class="about-copy">
-      <h2 id="about-heading">Meet Conner Groom.</h2>
-      <p>Conner leads Groom Landscape Designs in Georgetown. Bring any plans you already have for your yard. If you’re still deciding, tell us how you’d like to use the space.</p>
+      <p>Conner leads Groom Landscape Designs in Georgetown and works alongside his crew. He wants you to know who’ll be working in your yard and who you can talk to about the work.</p>
+      <p>Have a plan already? Bring it. If you’re still deciding, tell us how you’d like to spend time outside.</p>
       {quote_link("Talk about your project", "text-link")}
     </div>
   </div>
@@ -294,6 +293,7 @@ def home():
 <section class="home-areas" aria-labelledby="home-areas-heading">
   <div class="shell home-areas-inner">
     <div>
+      <img class="area-oak" src="{base}assets/groom-oak-cream.png" alt="" width="256" height="128" loading="lazy" decoding="async">
       <h2 id="home-areas-heading">Rooted in Georgetown.</h2>
       <p>Planning a project near Georgetown? Tell us where your yard is and what you’d like to change. If you’re in Tarrytown, Lakeway, Steiner Ranch or <a href="{base}areas/cedar-park/">Cedar Park</a>, we’d be glad to hear what you have in mind.</p>
       <a class="text-link" href="{base}{AREA_HUB}">See all service areas<span class="link-arrow" aria-hidden="true"></span></a>
