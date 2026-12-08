@@ -188,7 +188,6 @@ def document(route, title, description, content):
 def image_frame(base, key, alt, style=""):
     return f"""<figure class="image-frame {style}">
   {picture(base, key, alt)}
-  <figcaption>Landscape concept illustration</figcaption>
 </figure>"""
 
 
@@ -265,8 +264,7 @@ def home():
     content = f"""
 <section class="home-hero" aria-labelledby="home-heading">
   <figure class="hero-visual">
-    {picture(base, "hero", "An illustrated Hill Country landscape with a limestone path, native planting and a live oak", eager=True)}
-    <figcaption>Landscape concept illustration</figcaption>
+    {picture(base, "hero", "Hill Country landscape with a limestone path, native planting and a live oak", eager=True)}
   </figure>
   <div class="shell hero-content">
     <h1 id="home-heading">Landscape design<br> &amp; installation.</h1>

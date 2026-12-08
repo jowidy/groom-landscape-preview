@@ -246,19 +246,6 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
 
 .hero-visual img { object-position: 61% 52%; }
 
-.hero-visual figcaption, .image-frame figcaption {
-  position: absolute;
-  z-index: 1;
-  right: 0.7rem;
-  bottom: 0.7rem;
-  padding: 0.18rem 0.52rem;
-  border-radius: 0.2rem;
-  color: var(--white);
-  background: #213a2c;
-  font-size: 0.75rem;
-  line-height: 1.55;
-}
-
 .hero-content { padding-block: clamp(5rem, 10vw, 8.5rem) clamp(4rem, 8vw, 6.15rem); }
 .hero-content h1 {
   max-width: 14ch;
