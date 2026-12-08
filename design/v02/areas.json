@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "headline": "Start with what you want to keep",
+    "intro": "Planning a change to your Georgetown yard? Tell us what works now and what you would like to use more often. A good plan starts with what’s already there.",
+    "details": [
+      {
+        "title": "Keep familiar features",
+        "text": "Point out a favorite tree, view or sitting spot. Tell us where you want more shade or an easier walk to the door."
+      },
+      {
+        "title": "Watch the water",
+        "text": "Say where water collects after a storm or where the soil washes out. Those details can affect where a path or bed belongs."
+      }
+    ],
+    "prompt": "Tell us about your Georgetown project."
+  },
+  {
+    "slug": "round-rock",
+    "name": "Round Rock",
+    "headline": "Make everyday routes easier",
+    "intro": "Tell us how you move through your Round Rock yard on a regular day. If getting from the door to the seating area feels awkward, start there.",
+    "details": [
+      {
+        "title": "Plan around the back door",
+        "text": "Think about how often you take food, chairs or garden tools from the house into the yard."
+      },
+      {
+        "title": "Give paths a clear job",
+        "text": "Show us where people cut through the grass or where a narrow walkway makes it hard to pass."
+      }
+    ],
+    "prompt": "Tell us what you envision for your Round Rock yard."
+  },
+  {
+    "slug": "leander",
+    "name": "Leander",
+    "headline": "Start with slope and access",
+    "intro": "When you’re rethinking a Leander yard, show us the grade changes, where you enter and where you would like to spend time outside.",
+    "details": [
+      {
+        "title": "Talk through changes in grade",
+        "text": "Show where the yard slopes and the route you want to use to get around it."
+      },
+      {
+        "title": "Account for sun and shade",
+        "text": "Consider when you’ll use the space and which areas stay sunny or shaded at that time."
+      }
+    ],
+    "prompt": "Tell us about your Leander property and ideas."
+  },
+  {
+    "slug": "north-austin",
+    "name": "North Austin",
+    "headline": "Choose where you want privacy",
+    "intro": "If your North Austin yard needs more useful space or a little separation from nearby views, tell us where you want to sit and what you want to see.",
+    "details": [
+      {
+        "title": "Keep the views you enjoy",
+        "text": "Show the parts of the yard you like looking at from inside. Point out anything you want to screen."
+      },
+      {
+        "title": "Plan for a tight space",
+        "text": "When space is limited, think about which paths, beds or sitting areas need the most room."
+      }
+    ],
+    "prompt": "Share your North Austin landscape plans."
+  },
+  {
+    "slug": "cedar-park",
+    "name": "Cedar Park",
+    "headline": "Bring one clear priority",
+    "intro": "For a project in Cedar Park, share the location, the part of the yard that needs work and how much you want to change. We’ll discuss whether the project fits.",
+    "details": [
+      {
+        "title": "Pick the first problem",
+        "text": "Tell us where there’s too much afternoon sun, too little space to sit or a route you’d like to make easier."
+      },
+      {
+        "title": "Show us the connection",
+        "text": "Consider how a front entry, side path or back patio needs to work with the rest of the yard."
+      }
+    ],
+    "prompt": "Tell us where your Cedar Park project is and what you have in mind."
+  },
+  {
+    "slug": "liberty-hill",
+    "name": "Liberty Hill",
+    "headline": "Plan the space around the house",
+    "intro": "If your Liberty Hill property has extra room, think about which outdoor areas you want to use regularly. Share the location and scope so we can discuss fit.",
+    "details": [
+      {
+        "title": "Keep daily uses close",
+        "text": "Think about which places you’ll visit most often and how far you want to walk from the house."
+      },
+      {
+        "title": "Connect the rest of the property",
+        "text": "Show where you want paths, beds or gathering areas to meet the parts of the property you plan to leave as they are."
+      }
+    ],
+    "prompt": "Share your Liberty Hill location and project ideas."
+  },
+  {
+    "slug": "south-austin",
+    "name": "South Austin",
+    "headline": "Describe the full project",
+    "intro": "If you’re considering a larger custom landscape in South Austin, tell us where the property is and how much of the yard you want to redesign. Groom can discuss fit for your project.",
+    "details": [
+      {
+        "title": "Tell us what needs to work together",
+        "text": "A layout that includes planting, paths and seating is easier to discuss when you can show the whole area."
+      },
+      {
+        "title": "Include practical details",
+        "text": "Share site access, features you want to keep and any timing that matters to you."
+      }
+    ],
+    "prompt": "Tell us about your South Austin property and the scope of your project."
+  }
+]

@@ -1,0 +1,91 @@
+document.querySelectorAll("[data-concepts]").forEach((section) => {
+  const picker = section.querySelector(".concept-picker");
+  const buttons = Array.from(picker.querySelectorAll("[data-concept]"));
+  const panels = Array.from(section.querySelectorAll("[data-panel]"));
+
+  picker.hidden = false;
+  section.addEventListener("click", (event) => {
+    const selected = event.target.closest("[data-concept]");
+    if (!selected || selected.getAttribute("aria-pressed") === "true") return;
+
+    buttons.forEach((button) => {
+      button.setAttribute("aria-pressed", String(button === selected));
+    });
+    panels.forEach((panel) => {
+      const active = panel.dataset.panel === selected.dataset.concept;
+      panel.hidden = !active;
+      panel.classList.toggle("is-new", active);
+    });
+  });
+});
+
+document.querySelectorAll("[data-estimate]").forEach((form) => {
+  const status = form.querySelector(".form-status");
+  const errorSummary = form.querySelector(".form-error");
+  const focus = form.querySelector("#quote-focus");
+  const focusStatus = form.querySelector(".focus-status");
+
+  document.querySelectorAll("[data-apply-concept]").forEach((link) => {
+    link.addEventListener("click", () => {
+      focus.value = link.dataset.applyConcept;
+      focusStatus.textContent = `Project focus added: ${focus.selectedOptions[0].textContent}.`;
+    });
+  });
+
+  focus.addEventListener("change", () => {
+    focusStatus.textContent = "";
+  });
+
+  function updateFieldError(field) {
+    const error = document.getElementById(field.getAttribute("aria-describedby"));
+    if (field.validity.valid) {
+      field.removeAttribute("aria-invalid");
+      error.textContent = "";
+      return;
+    }
+    field.setAttribute("aria-invalid", "true");
+    error.textContent = field.validity.valueMissing
+      ? field.dataset.requiredMessage
+      : "Enter a valid email address.";
+  }
+
+  form.addEventListener("invalid", (event) => {
+    updateFieldError(event.target);
+    errorSummary.textContent = "Check the highlighted fields and try again.";
+  }, true);
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    status.textContent = "Preview complete. No estimate request was sent.";
+  });
+
+  form.addEventListener("input", (event) => {
+    status.textContent = "";
+    if (event.target.hasAttribute("aria-invalid")) updateFieldError(event.target);
+    if (!form.querySelector("[aria-invalid]")) errorSummary.textContent = "";
+  });
+});
+
+document.querySelectorAll(".mobile-nav").forEach((menu) => {
+  const button = menu.querySelector("button");
+  const nav = menu.querySelector("nav");
+  nav.hidden = true;
+  button.hidden = false;
+
+  function setOpen(open) {
+    nav.hidden = !open;
+    button.setAttribute("aria-expanded", String(open));
+  }
+
+  button.addEventListener("click", () => setOpen(nav.hidden));
+  menu.addEventListener("click", (event) => {
+    if (event.target.closest("nav a")) setOpen(false);
+  });
+  menu.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !nav.hidden) {
+      event.preventDefault();
+      setOpen(false);
+      button.focus();
+    }
+  });
+});
