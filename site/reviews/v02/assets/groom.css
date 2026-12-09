@@ -28,6 +28,7 @@
   --heading: Newsreader, Georgia, serif;
   --body: "DM Sans", system-ui, sans-serif;
   --header-height: 5.25rem;
+  --ease-arrive: cubic-bezier(0.16, 1, 0.3, 1);
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-height) + 1.5rem);
 }
@@ -194,7 +195,7 @@ p { max-width: 64ch; }
   transform: rotate(45deg);
 }
 
-a:hover .link-arrow { transform: translateX(0.22rem); }
+a:is(:hover, :focus-visible) .link-arrow { transform: translateX(0.22rem); }
 
 .home-hero {
   min-height: clamp(32rem, 70svh, 44rem);
@@ -210,6 +211,7 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
   position: absolute;
   z-index: -1;
   inset: 0;
+  overflow: hidden;
 }
 
 .hero-visual::after {
@@ -268,6 +270,7 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
 }
 
 .project-steps li {
+  position: relative;
   padding-block: 1.15rem 0.4rem;
   border-top: 1px solid #a4a597;
 }
@@ -311,6 +314,7 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
   background: transparent;
   font-size: 0.94rem;
   font-weight: 700;
+  transition: border-color 180ms ease-out;
 }
 
 .concept-picker button:hover { background: var(--stone); }
@@ -334,13 +338,6 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
 .concept-story h3 { max-width: 13ch; }
 .concept-story p { margin-top: 0.85rem; color: var(--muted); }
 .concept-story .text-link { margin-top: 1.1rem; }
-
-.concept-panel.is-new .image-frame img { animation: settle 420ms cubic-bezier(0.19, 1, 0.22, 1) both; }
-
-@keyframes settle {
-  from { transform: scale(1.035); opacity: 0.8; }
-  to { transform: scale(1); opacity: 1; }
-}
 
 .about-section { background: #ede9da; }
 
@@ -577,6 +574,7 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
   }
   .mobile-nav-button[hidden], .mobile-nav nav[hidden] { display: none; }
   .mobile-nav-button span { width: 0.46rem; height: 0.46rem; border-right: 1px solid; border-bottom: 1px solid; transform: translateY(-0.11rem) rotate(45deg); }
+  .mobile-nav-button span { transition: transform 200ms var(--ease-arrive); }
   .mobile-nav-button[aria-expanded="true"] span { transform: translateY(0.11rem) rotate(225deg); }
   .mobile-nav nav {
     position: absolute;
@@ -642,6 +640,73 @@ a:hover .link-arrow { transform: translateX(0.22rem); }
 @media (max-width: 23rem) {
   .header-cta-full { display: none; }
   .header-cta-short { display: inline; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero.has-light .hero-visual::before {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 72% 38%, #ffdc9e66, transparent 64%);
+    content: "";
+    pointer-events: none;
+    opacity: 0;
+    animation: landscape-light 760ms var(--ease-arrive);
+  }
+
+  .home-hero.has-light h1 { animation: heading-arrive 580ms var(--ease-arrive); }
+  .about-portrait.has-entered { animation: portrait-arrive 600ms var(--ease-arrive); }
+  .area-oak.has-entered { animation: image-fade 440ms var(--ease-arrive); }
+
+  .project-steps.has-entered li::before {
+    position: absolute;
+    inset: -1px 0 auto;
+    height: 1px;
+    background: var(--moss);
+    content: "";
+    transform-origin: left;
+    animation: step-rule 480ms var(--ease-arrive) both;
+  }
+  .project-steps li:nth-child(2)::before { animation-delay: 65ms; }
+  .project-steps li:nth-child(3)::before { animation-delay: 130ms; }
+
+  .concept-panel.is-new .image-frame img { animation: scene-arrive 490ms var(--ease-arrive); }
+  .concept-panel.is-new .concept-story { animation: detail-arrive 360ms var(--ease-arrive); }
+  .questions details[open] > p, .focus-status:not(:empty) { animation: detail-arrive 260ms var(--ease-arrive); }
+  .mobile-nav-button[aria-expanded="true"] + nav { animation: menu-arrive 240ms var(--ease-arrive); }
+}
+
+@keyframes landscape-light {
+  0% { opacity: 0; transform: translateX(-8%); }
+  35% { opacity: 0.75; }
+  100% { opacity: 0; transform: translateX(7%); }
+}
+
+@keyframes heading-arrive {
+  from { opacity: 0.76; transform: translateY(0.45rem); }
+}
+
+@keyframes portrait-arrive {
+  from { opacity: 0.48; transform: translateY(0.55rem); }
+}
+
+@keyframes image-fade {
+  from { opacity: 0.45; }
+}
+
+@keyframes step-rule {
+  from { transform: scaleX(0); }
+}
+
+@keyframes scene-arrive {
+  from { transform: scale(1.035); opacity: 0.72; }
+}
+
+@keyframes detail-arrive {
+  from { opacity: 0.88; transform: translateY(0.23rem); }
+}
+
+@keyframes menu-arrive {
+  from { opacity: 0.88; transform: translateY(-0.3rem); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -92,3 +92,29 @@ document.querySelectorAll(".mobile-nav").forEach((menu) => {
     }
   });
 });
+
+if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const hero = document.querySelector(".home-hero");
+  const image = hero?.querySelector(".hero-visual img");
+  if (image && !window.location.hash) {
+    const revealLight = () => hero.classList.add("has-light");
+    if (image.complete && image.naturalWidth) {
+      revealLight();
+    } else {
+      image.addEventListener("load", revealLight, { once: true });
+    }
+  }
+
+  if ("IntersectionObserver" in window) {
+    const entranceObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        target.classList.add("has-entered");
+        observer.unobserve(target);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    document.querySelectorAll(".project-steps, .about-portrait, .area-oak").forEach((element) => {
+      entranceObserver.observe(element);
+    });
+  }
+}
