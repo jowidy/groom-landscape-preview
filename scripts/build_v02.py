@@ -284,8 +284,8 @@ def home():
   <div class="shell about-inner">
     <div class="about-copy">
       <h2 id="about-heading">Meet Conner Groom.</h2>
-      <p>Conner leads Groom Landscape Designs in Georgetown and works alongside his crew on residential landscape projects.</p>
-      <p>He’s building a business his family can be proud of. He wants homeowners to know who’ll be working in their yard and feel comfortable talking through the work with him.</p>
+      <p>Landscaping runs in Conner’s family. His great-grandfather ran a landscape company, his grandfather owned a plant nursery, and his dad was a landscape architect. Conner grew up around the work and spent four years working alongside his dad.</p>
+      <p>These days, Conner leads Groom Landscape Designs and still works out in the field with his crew. He wants you to know who’s behind the work and feel comfortable talking with him about what you have in mind for your yard.</p>
       {quote_link("Talk about your project", "text-link")}
     </div>
     <figure class="about-portrait">
