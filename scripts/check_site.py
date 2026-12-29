@@ -11,7 +11,7 @@ PUBLISHABLE_FILES = {
     ".png", ".svg", ".webp", ".woff2",
 }
 FONT_LICENSES = {"dm-sans-OFL.txt", "newsreader-OFL.txt"}
-VIDEO_PREVIEW_FILES = {"reviews/v04/assets/groom-hero-review.mp4", "reviews/v05/assets/groom-hero-review.mp4"}
+VIDEO_PREVIEW_FILES = {"reviews/v04/assets/groom-hero-review.mp4", "reviews/v05/assets/groom-hero-review.mp4", "reviews/v06/assets/groom-hero-review.mp4"}
 
 
 class PreviewPage(HTMLParser):
